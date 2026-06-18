@@ -21,8 +21,6 @@
 - [All-in-One Platforms](#all-in-one-platforms)
 - [Pricing Comparison](#pricing-comparison)
 - [Choosing the Right Tool](#choosing-the-right-tool)
-- [Contributing](#contributing)
-- [License](#license)
 
 ---
 
