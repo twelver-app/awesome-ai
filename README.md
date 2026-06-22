@@ -68,6 +68,7 @@ Platforms focused on conversational AI and large language model access.
 | **[Runway](https://runwayml.com)** | Gen series | ✅ | ✅ | ✅ | ✅ | ❌ | 5–16s | $12–$76/mo |
 | **[Pika](https://pika.art)** | Pika series | ✅ | ✅ | ❌ | ❌ | ❌ | ~5s | $8–$28/mo |
 | **[Kling](https://klingai.com)** | Kling series | ✅ | ✅ | ✅ | ✅ | ✅ Reference | 2–10s | $7–$26/mo |
+| **[ImagineClip](https://imagineclip.com)** | Prompt, image, and effects workflows | ✅ | ✅ | ✅ | ❌ | ✅ Images+effects | Short clips | Free tier + paid |
 | **[Hailuo / MiniMax](https://hailuoai.video)** | Hailuo series | ✅ | ✅ | ❌ | ❌ | ❌ | 6–10s | Free tier + paid |
 | **[Luma](https://lumalabs.ai)** | Dream Machine series | ✅ | ✅ | ❌ | ❌ | ❌ | ~5s | Free tier + paid |
 | **[Google Veo](https://deepmind.google/technologies/veo/)** | Veo series | ✅ | ✅ | ⚠️ | ⚠️ | ⚠️ | 4–15s | Via Google AI Studio |
@@ -297,4 +298,3 @@ Platforms that bundle multiple AI modalities (chat + images + video + audio + mo
 
 - **Full local control and privacy**
 - **Unlimited customization** (LoRAs, ControlNet, custom checkpoints)
-
